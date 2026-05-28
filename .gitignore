@@ -1,0 +1,27 @@
+# Build do Maven
+target/
+
+# Arquivos compilados
+*.class
+
+# Logs
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Arquivos de ambiente/senhas
+.env

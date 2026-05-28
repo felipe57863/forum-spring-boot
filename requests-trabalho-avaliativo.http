@@ -1,0 +1,32 @@
+### 1 - Enviar para o frontend os detalhes do tópico 2
+GET http://localhost:8080/topicos/2
+
+
+### 2 - Cadastrar você como usuário do sistema
+POST http://localhost:8080/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Luis Felipe",
+  "email": "felipe57863@outlook.com",
+  "senha": "123456"
+}
+
+
+### 3 - Listar os usuários e conferir o ID gerado para você
+GET http://localhost:8080/usuarios
+
+
+### 4 - Responder ao tópico 2
+POST http://localhost:8080/respostas
+Content-Type: application/json
+
+{
+  "mensagem": "Resposta do Luis Felipe para o tópico 2",
+  "topicoId": 2,
+  "autorId": 2
+}
+
+
+### 5 - Listar os detalhes do tópico 2 com suas respostas
+GET http://localhost:8080/topicos/2

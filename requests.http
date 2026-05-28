@@ -1,0 +1,81 @@
+### Listar todos os tópicos
+GET http://localhost:8080/topicos
+
+
+### Buscar tópicos por nome do curso
+GET http://localhost:8080/topicos?nomeCurso=Spring%20Boot
+
+
+### Buscar tópicos por status
+GET http://localhost:8080/topicos?status=NAO_RESPONDIDO
+
+
+### Detalhar tópico por ID
+GET http://localhost:8080/topicos/1
+
+
+### Cadastrar novo tópico
+POST http://localhost:8080/topicos
+Content-Type: application/json
+
+{
+  "titulo": "Dúvida Postman",
+  "mensagem": "Texto da mensagem",
+  "nomeCurso": "Spring Boot"
+}
+
+
+### Atualizar tópico
+PUT http://localhost:8080/topicos/3
+Content-Type: application/json
+
+{
+  "titulo": "Atualizado",
+  "mensagem": "Mensagem nova"
+}
+
+
+### Excluir tópico
+DELETE http://localhost:8080/topicos/3
+
+
+### Listar cursos
+GET http://localhost:8080/cursos
+
+
+### Cadastrar curso
+POST http://localhost:8080/cursos
+Content-Type: application/json
+
+{
+  "nome": "Curso de Spring do Luis Felipe",
+  "categoria": "Trabalho Spring Rest API"
+}
+
+
+### Atualizar nome do curso
+PUT http://localhost:8080/cursos/3
+Content-Type: application/json
+
+{
+  "nome": "Curso Spring Atualizado"
+}
+
+
+### Excluir curso
+DELETE http://localhost:8080/cursos/3
+
+
+### Listar usuários
+GET http://localhost:8080/usuarios
+
+
+### Cadastrar usuário
+POST http://localhost:8080/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Luis Felipe",
+  "email": "luisfelipe@email.com",
+  "senha": "123456"
+}
