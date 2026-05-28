@@ -2,6 +2,7 @@ package br.edu.fema.forum;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.data.web.config.EnableSpringDataWebSupport;
 
 /**
  * Classe principal da aplicação Fórum.
@@ -9,6 +10,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
  * É a partir dessa classe que o Spring Boot inicia o projeto.
  */
 @SpringBootApplication
+@EnableSpringDataWebSupport
 public class ForumApplication {
 
 	/**
